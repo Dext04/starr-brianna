@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Starr-Brianna — Creator, Organizer, Storyteller, Strategist</title>
+  <meta name="description" content="Starr-Brianna is a Maryland-based creator, organizer, storyteller, and strategist. She brings beauty, order, and intention to everything she touches.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Starr-Brianna — Creator, Organizer, Storyteller, Strategist">
+  <meta property="og:description" content="Starr-Brianna is a Maryland-based creator, organizer, storyteller, and strategist. She brings beauty, order, and intention to everything she touches.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="[OG_IMAGE_URL]">
+  <meta property="og:url" content="[SITE_URL]">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#10022;</text></svg>">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        Starr-Brianna
+        <span>Creator &middot; Organizer &middot; Storyteller</span>
+      </a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link active">Home</a></li>
+          <li><a href="about.html" class="nav__link">About</a></li>
+          <li><a href="services.html" class="nav__link">Work With Me</a></li>
+          <li><a href="writing.html" class="nav__link">Writing</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Toggle navigation menu">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay">
+    <ul class="nav-overlay__list">
+      <li><a href="index.html" class="nav-overlay__link">Home</a></li>
+      <li><a href="about.html" class="nav-overlay__link">About</a></li>
+      <li><a href="services.html" class="nav-overlay__link">Work With Me</a></li>
+      <li><a href="writing.html" class="nav-overlay__link">Writing</a></li>
+      <li><a href="contact.html" class="nav-overlay__link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero hero--home">
+    <div class="container">
+      <div class="hero__grid">
+        <div class="hero__content">
+          <p class="hero__label">Welcome</p>
+          <h1 class="hero__title">Beauty, order,<br>and intention&mdash;<br>in everything.</h1>
+          <div class="hero__divider"></div>
+          <p class="hero__subtitle">Creator. Organizer. Storyteller. Strategist.</p>
+          <p class="hero__text">I help people and brands create spaces, stories, and systems that feel as good as they look. Whether it's your home, your business, or your next big idea&mdash;I bring clarity, beauty, and heart to the work.</p>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="services.html" class="btn btn--primary">Work With Me</a>
+            <a href="about.html" class="btn btn--ghost">My Story</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <div class="hero__image-placeholder">
+            <span class="placeholder-label">[HERO_PHOTO]</span>
+          </div>
+          <div class="hero__video-placeholder">
+            <!-- Replace placeholder with video embed or HTML5 video -->
+            <!-- Example: <video src="your-video.mp4" poster="poster.jpg" controls></video> -->
+            <!-- Example: <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
+            <span class="placeholder-label">[HERO_VIDEO]</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES OVERVIEW ========== -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section__header">
+        <p class="text-muted">What I Do</p>
+        <h2>Three ways I serve</h2>
+        <p>Every project is rooted in intention, beauty, and a deep belief that how we live and work matters.</p>
+      </div>
+      <div class="services-grid stagger-children">
+
+        <!-- Service 1: Organizing -->
+        <div class="service-card animate-on-scroll">
+          <div class="service-card__number">01</div>
+          <h3 class="service-card__title">Organizing</h3>
+          <p class="service-card__text">From full home resets to lifestyle decluttering, I create systems that bring peace to your everyday. Your space should support the life you're building.</p>
+          <a href="services.html#organizing" class="btn btn--ghost">Learn More</a>
+        </div>
+
+        <!-- Service 2: Marketing -->
+        <div class="service-card animate-on-scroll">
+          <div class="service-card__number">02</div>
+          <h3 class="service-card__title">Marketing</h3>
+          <p class="service-card__text">Creative direction, content strategy, and brand storytelling for small businesses and creators who want to show up with clarity and soul.</p>
+          <a href="services.html#digital" class="btn btn--ghost">Learn More</a>
+        </div>
+
+        <!-- Service 3: Experiences -->
+        <div class="service-card animate-on-scroll">
+          <div class="service-card__number">03</div>
+          <h3 class="service-card__title">Experiences</h3>
+          <p class="service-card__text">Community events, creative collaborations, and gatherings that bring people together with purpose. Real moments, real connection.</p>
+          <a href="services.html#experiences" class="btn btn--ghost">Learn More</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT TEASER ========== -->
+  <section class="section">
+    <div class="container container--narrow" style="text-align: center;">
+      <p class="text-muted animate-on-scroll">The Heart Behind the Work</p>
+      <h2 class="animate-on-scroll" style="margin-bottom: 1.5rem;">There&rsquo;s a thread that connects everything I do.</h2>
+      <p class="animate-on-scroll" style="font-family: var(--font-accent); font-size: 1.15rem; font-style: italic; color: var(--color-accent); max-width: 580px; margin: 0 auto 2rem;">
+        It&rsquo;s the belief that beauty is not a luxury&mdash;it&rsquo;s a language. And when we create with intention, we create space for people to feel seen, cared for, and inspired.
+      </p>
+      <a href="about.html" class="btn btn--outline animate-on-scroll">Read My Story</a>
+    </div>
+  </section>
+
+  <!-- ========== CTA SECTION ========== -->
+  <section class="cta-section">
+    <div class="container">
+      <p class="text-muted" style="color: var(--color-accent-light); margin-bottom: 0.75rem;">Ready to Begin?</p>
+      <h2>Let&rsquo;s create something<br>that matters.</h2>
+      <p>Whether you need your space organized, your brand elevated, or your next event brought to life&mdash;I&rsquo;d love to hear from you.</p>
+      <a href="contact.html" class="btn btn--primary">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- ========== LEAD MAGNET ========== -->
+  <section class="lead-magnet">
+    <div class="container">
+      <div class="lead-magnet__inner animate-on-scroll">
+        <p class="lead-magnet__label">Free Resource</p>
+        <h2 class="lead-magnet__title">Get your free<br>[FREE_RESOURCE_TITLE]</h2>
+        <p class="lead-magnet__text">A thoughtful guide to help you [RESOURCE_DESCRIPTION]. Delivered straight to your inbox&mdash;no spam, just goodness.</p>
+        <form class="lead-magnet__form" action="#" method="POST">
+          <input type="email" name="email" placeholder="Your email address" required>
+          <button type="submit" class="btn btn--primary">Send It</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <div class="footer__logo">Starr-Brianna</div>
+          <p class="footer__tagline">Creator, organizer, storyteller, strategist.<br>Based in Maryland.</p>
+        </div>
+        <div class="footer__nav">
+          <div class="footer__nav-column">
+            <h4>Navigate</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="services.html">Work With Me</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-column">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="writing.html">Writing</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="[SUBSTACK_URL]" target="_blank" rel="noopener">Substack</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span class="current-year">2026</span> Starr-Brianna. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="[INSTAGRAM_URL]" target="_blank" rel="noopener">Instagram</a>
+          <a href="[SUBSTACK_URL]" target="_blank" rel="noopener">Substack</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

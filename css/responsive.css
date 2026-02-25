@@ -1,0 +1,253 @@
+/* ============================================
+   STARR-BRIANNA — Responsive Styles
+   Mobile-first breakpoints
+   ============================================ */
+
+/* --- Tablet and below (max-width: 1024px) --- */
+@media (max-width: 1024px) {
+  :root {
+    --space-3xl: 6rem;
+    --space-2xl: 4.5rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .hero__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+
+  .hero__media {
+    order: -1;
+    max-width: 500px;
+  }
+
+  .about-story {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+
+  .about-story__image {
+    position: static;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+
+  .journal-grid {
+    gap: var(--space-lg);
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    gap: var(--space-lg);
+  }
+
+  .footer__nav {
+    gap: var(--space-lg);
+  }
+}
+
+/* --- Tablet (max-width: 768px) --- */
+@media (max-width: 768px) {
+  :root {
+    --space-3xl: 4.5rem;
+    --space-2xl: 3.5rem;
+    --space-xl: 2.5rem;
+  }
+
+  /* Navigation */
+  .nav {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .header__inner {
+    height: 64px;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: auto;
+    padding-top: calc(64px + var(--space-xl));
+    padding-bottom: var(--space-xl);
+  }
+
+  .hero--home {
+    min-height: auto;
+    padding-top: calc(64px + var(--space-xl));
+  }
+
+  .page-hero {
+    padding-top: calc(64px + var(--space-2xl));
+    padding-bottom: var(--space-xl);
+  }
+
+  .page-hero__image {
+    margin-top: var(--space-lg);
+  }
+
+  /* Services */
+  .services-list {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    padding: var(--space-lg);
+  }
+
+  /* Journal */
+  .journal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Forms */
+  .form__row {
+    grid-template-columns: 1fr;
+  }
+
+  .lead-magnet__form {
+    flex-direction: column;
+  }
+
+  .lead-magnet__form .btn {
+    justify-content: center;
+  }
+
+  /* Footer */
+  .footer__bottom {
+    flex-direction: column;
+    gap: var(--space-sm);
+    text-align: center;
+  }
+
+  .footer__nav {
+    flex-wrap: wrap;
+  }
+}
+
+/* --- Mobile (max-width: 480px) --- */
+@media (max-width: 480px) {
+  :root {
+    --space-3xl: 3.5rem;
+    --space-2xl: 2.5rem;
+    --space-xl: 2rem;
+    --space-lg: 1.5rem;
+  }
+
+  html {
+    font-size: 15px;
+  }
+
+  .container {
+    padding: 0 var(--space-md);
+  }
+
+  .header__inner {
+    padding: 0 var(--space-md);
+    height: 60px;
+  }
+
+  .header__logo {
+    font-size: 1.3rem;
+  }
+
+  .hero__image-placeholder {
+    aspect-ratio: 4 / 5;
+  }
+
+  .service-card__number {
+    font-size: 2.2rem;
+  }
+
+  .nav-overlay__link {
+    font-size: 1.6rem;
+  }
+
+  .cta-section {
+    padding: var(--space-2xl) 0;
+  }
+
+  .btn {
+    padding: 12px 24px;
+    font-size: 0.75rem;
+  }
+
+  .footer__nav {
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+
+  .journal-card__title {
+    font-size: 1.2rem;
+  }
+}
+
+/* --- Large screens (min-width: 1400px) --- */
+@media (min-width: 1400px) {
+  html {
+    font-size: 17px;
+  }
+
+  .hero--home {
+    min-height: 95vh;
+  }
+}
+
+/* --- Print Styles --- */
+@media print {
+  .header,
+  .hamburger,
+  .nav-overlay,
+  .footer,
+  .cta-section,
+  .lead-magnet {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+    font-size: 12pt;
+  }
+
+  .section {
+    padding: 1rem 0;
+    page-break-inside: avoid;
+  }
+
+  a {
+    color: black;
+    text-decoration: underline;
+  }
+}
+
+/* --- Reduced Motion --- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-on-scroll {
+    opacity: 1;
+    transform: none;
+  }
+}
