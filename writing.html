@@ -65,44 +65,35 @@
   <section class="page-hero">
     <div class="container">
       <p class="page-hero__label">Journal</p>
-      <h1 class="page-hero__title">Writing</h1>
+      <h1 class="page-hero__title">Writing &amp; <span class="text-gradient">Reflections</span></h1>
       <p class="page-hero__subtitle">Words on faith, beauty, order, womanhood, and the art of living with intention.</p>
     </div>
   </section>
 
-  <!-- ========== SUBSTACK EMBED ========== -->
+  <!-- ========== JOURNAL POSTS (Magazine Layout) ========== -->
   <section class="section">
     <div class="container">
-      <div class="substack-embed animate-on-scroll">
-        <p class="substack-embed__label">I also write on Substack</p>
-        <h3 style="margin-bottom: 1rem;">Subscribe for letters on living intentionally</h3>
-        <p style="color: var(--color-muted); margin-bottom: 1.5rem; font-size: 0.95rem;">Reflections, stories, and thoughts delivered to your inbox. Free, personal, and written with care.</p>
-        <!-- [SUBSTACK_URL] — Replace with actual Substack embed or link -->
-        <!-- Example Substack embed: -->
-        <!-- <iframe src="https://yourusername.substack.com/embed" width="100%" height="320" style="border:none; background:white;" frameborder="0" scrolling="no"></iframe> -->
-        <a href="[SUBSTACK_URL]" class="btn btn--primary" target="_blank" rel="noopener">Read on Substack</a>
+      <div class="section__header">
+        <p class="text-muted animate-on-scroll">Recent Entries</p>
+        <h2 class="animate-on-scroll">From the journal</h2>
       </div>
-    </div>
-  </section>
+      <div class="journal-grid journal-grid--magazine stagger-children">
 
-  <!-- ========== JOURNAL POSTS ========== -->
-  <section class="section section--alt">
-    <div class="container">
-      <div class="section__header animate-on-scroll">
-        <p class="text-muted">Recent Entries</p>
-        <h2>From the journal</h2>
-      </div>
-      <div class="journal-grid stagger-children">
-
-        <!-- Post 1 -->
+        <!-- Featured Post -->
         <article class="journal-card animate-on-scroll">
           <div class="journal-card__image">
-            <span class="placeholder-label">[POST_1_IMAGE]</span>
+            <span class="placeholder-label">[FEATURED_POST_IMAGE]</span>
           </div>
-          <p class="journal-card__date">[POST_1_DATE]</p>
-          <h3 class="journal-card__title">[POST_1_TITLE]</h3>
-          <p class="journal-card__excerpt">[POST_1_EXCERPT] — A reflection on what it means to steward our spaces, our gifts, and our time with intention. How beauty isn't about perfection — it's about presence.</p>
-          <a href="#" class="btn btn--ghost">Read More</a>
+          <div>
+            <div class="journal-card__meta">
+              <span class="journal-card__tag">Intentional Living</span>
+              <span class="journal-card__reading-time">8 min read</span>
+            </div>
+            <p class="journal-card__date">[FEATURED_POST_DATE]</p>
+            <h3 class="journal-card__title">[FEATURED_POST_TITLE] &mdash; On Beauty as a Language, Not a Luxury</h3>
+            <p class="journal-card__excerpt">A reflection on what it means to steward our spaces, our gifts, and our time with intention. How beauty isn&rsquo;t about perfection&mdash;it&rsquo;s about presence. And why the way we create our environments says everything about how we want to live.</p>
+            <a href="#" class="btn btn--ghost">Read More</a>
+          </div>
         </article>
 
         <!-- Post 2 -->
@@ -110,9 +101,13 @@
           <div class="journal-card__image">
             <span class="placeholder-label">[POST_2_IMAGE]</span>
           </div>
+          <div class="journal-card__meta">
+            <span class="journal-card__tag">Organizing</span>
+            <span class="journal-card__reading-time">5 min read</span>
+          </div>
           <p class="journal-card__date">[POST_2_DATE]</p>
-          <h3 class="journal-card__title">[POST_2_TITLE]</h3>
-          <p class="journal-card__excerpt">[POST_2_EXCERPT] — On the quiet power of organization and how clearing our physical space can open up room for the things that matter most.</p>
+          <h3 class="journal-card__title">[POST_2_TITLE] &mdash; The Quiet Power of an Ordered Space</h3>
+          <p class="journal-card__excerpt">On the quiet power of organization and how clearing our physical space can open up room for the things that matter most.</p>
           <a href="#" class="btn btn--ghost">Read More</a>
         </article>
 
@@ -121,9 +116,13 @@
           <div class="journal-card__image">
             <span class="placeholder-label">[POST_3_IMAGE]</span>
           </div>
+          <div class="journal-card__meta">
+            <span class="journal-card__tag">Branding</span>
+            <span class="journal-card__reading-time">6 min read</span>
+          </div>
           <p class="journal-card__date">[POST_3_DATE]</p>
-          <h3 class="journal-card__title">[POST_3_TITLE]</h3>
-          <p class="journal-card__excerpt">[POST_3_EXCERPT] — Why I believe storytelling is the most underrated tool in branding — and how learning to tell your own story can change everything.</p>
+          <h3 class="journal-card__title">[POST_3_TITLE] &mdash; Storytelling as the Most Underrated Brand Tool</h3>
+          <p class="journal-card__excerpt">Why I believe storytelling is the most underrated tool in branding&mdash;and how learning to tell your own story can change everything.</p>
           <a href="#" class="btn btn--ghost">Read More</a>
         </article>
 
@@ -132,9 +131,28 @@
           <div class="journal-card__image">
             <span class="placeholder-label">[POST_4_IMAGE]</span>
           </div>
+          <div class="journal-card__meta">
+            <span class="journal-card__tag">Faith</span>
+            <span class="journal-card__reading-time">7 min read</span>
+          </div>
           <p class="journal-card__date">[POST_4_DATE]</p>
-          <h3 class="journal-card__title">[POST_4_TITLE]</h3>
-          <p class="journal-card__excerpt">[POST_4_EXCERPT] — A letter about faith, womanhood, and the courage it takes to build something meaningful in a world that moves fast.</p>
+          <h3 class="journal-card__title">[POST_4_TITLE] &mdash; Building Something Meaningful in a World That Moves Fast</h3>
+          <p class="journal-card__excerpt">A letter about faith, womanhood, and the courage it takes to build something meaningful in a world that moves fast.</p>
+          <a href="#" class="btn btn--ghost">Read More</a>
+        </article>
+
+        <!-- Post 5 -->
+        <article class="journal-card animate-on-scroll">
+          <div class="journal-card__image">
+            <span class="placeholder-label">[POST_5_IMAGE]</span>
+          </div>
+          <div class="journal-card__meta">
+            <span class="journal-card__tag">Community</span>
+            <span class="journal-card__reading-time">4 min read</span>
+          </div>
+          <p class="journal-card__date">[POST_5_DATE]</p>
+          <h3 class="journal-card__title">[POST_5_TITLE] &mdash; Why Gathering Matters More Than Ever</h3>
+          <p class="journal-card__excerpt">Thoughts on why showing up in person, sharing a table, and making space for real conversation is one of the most radical things we can do.</p>
           <a href="#" class="btn btn--ghost">Read More</a>
         </article>
 
@@ -142,18 +160,52 @@
     </div>
   </section>
 
-  <!-- ========== SUBSCRIBE CTA ========== -->
+  <!-- ========== SUBSTACK EMBED ========== -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="substack-embed animate-on-scroll">
+        <p class="substack-embed__label">I also write on Substack</p>
+        <h3 style="margin-bottom: var(--space-sm);">Subscribe for letters on living intentionally</h3>
+        <p style="color: var(--color-muted); margin-bottom: var(--space-lg); font-size: 0.95rem; max-width: 480px; margin-left: auto; margin-right: auto;">Reflections, stories, and thoughts delivered to your inbox. Free, personal, and written with care.</p>
+        <!-- [SUBSTACK_URL] — Replace with actual Substack embed or link -->
+        <!-- Example Substack embed: -->
+        <!-- <iframe src="https://yourusername.substack.com/embed" width="100%" height="320" style="border:none; background:white;" frameborder="0" scrolling="no"></iframe> -->
+        <a href="[SUBSTACK_URL]" class="btn btn--primary" target="_blank" rel="noopener">Read on Substack</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PULL QUOTE ========== -->
   <section class="section">
+    <div class="container">
+      <div class="pull-quote animate-on-scroll--scale">
+        <p class="pull-quote__text">Writing, for me, is how I process the world. It&rsquo;s how I make sense of what I see, feel, and believe. And if my words help someone else feel less alone in theirs&mdash;that&rsquo;s everything.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SUBSCRIBE CTA ========== -->
+  <section class="section section--alt">
     <div class="container container--narrow" style="text-align: center;">
       <p class="text-muted animate-on-scroll">Stay Connected</p>
-      <h2 class="animate-on-scroll" style="margin-top: 0.5rem; margin-bottom: 1rem;">Never miss a new piece</h2>
-      <p class="animate-on-scroll" style="font-family: var(--font-accent); font-style: italic; color: var(--color-accent); font-size: 1.1rem; max-width: 500px; margin: 0 auto 2rem;">
+      <h2 class="animate-on-scroll" style="margin-top: 0.5rem; margin-bottom: var(--space-sm);">Never miss a new piece</h2>
+      <p class="animate-on-scroll" style="font-family: var(--font-accent); font-style: italic; color: var(--color-accent); font-size: 1.1rem; max-width: 500px; margin: 0 auto var(--space-lg);">
         Join the community of readers who value intention, beauty, and honest words.
       </p>
       <form class="lead-magnet__form animate-on-scroll" action="#" method="POST" style="max-width: 460px; margin: 0 auto;">
         <input type="email" name="email" placeholder="Your email address" required>
         <button type="submit" class="btn btn--primary">Subscribe</button>
       </form>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta-section">
+    <div class="container">
+      <p class="text-muted" style="color: var(--color-accent-light); margin-bottom: 0.75rem;">Want to Work Together?</p>
+      <h2>Let&rsquo;s create something<br>that matters.</h2>
+      <p>From organizing to branding to community events&mdash;I&rsquo;d love to hear what you&rsquo;re building.</p>
+      <a href="contact.html" class="btn btn--primary">Get in Touch</a>
     </div>
   </section>
 

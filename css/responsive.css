@@ -1,6 +1,6 @@
 /* ============================================
    STARR-BRIANNA — Responsive Styles
-   Mobile-first breakpoints
+   Premium Mobile-first Breakpoints
    ============================================ */
 
 /* --- Tablet and below (max-width: 1024px) --- */
@@ -23,6 +23,7 @@
   .hero__media {
     order: -1;
     max-width: 500px;
+    margin: 0 auto;
   }
 
   .about-story {
@@ -45,6 +46,10 @@
     gap: var(--space-lg);
   }
 
+  .journal-grid--magazine .journal-card:first-child {
+    grid-template-columns: 1fr;
+  }
+
   .footer__inner {
     flex-direction: column;
     gap: var(--space-lg);
@@ -52,6 +57,53 @@
 
   .footer__nav {
     gap: var(--space-lg);
+  }
+
+  .process-steps {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+
+  .process-steps::before {
+    top: 0;
+    left: 50%;
+    width: 1px;
+    height: 100%;
+    right: auto;
+  }
+
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline__item {
+    grid-template-columns: auto 1fr;
+    gap: var(--space-md);
+  }
+
+  .timeline::before {
+    left: 6px;
+  }
+
+  .timeline__item:nth-child(odd) .timeline__content,
+  .timeline__item:nth-child(even) .timeline__content {
+    text-align: left;
+    grid-column: 2;
+  }
+
+  .timeline__item:nth-child(even) .timeline__year {
+    grid-column: 2;
+    grid-row: auto;
+    text-align: left;
+  }
+
+  .timeline__item:nth-child(even) .timeline__dot {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .photo-grid {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 
@@ -61,6 +113,7 @@
     --space-3xl: 4.5rem;
     --space-2xl: 3.5rem;
     --space-xl: 2.5rem;
+    --header-height: 64px;
   }
 
   /* Navigation */
@@ -73,28 +126,35 @@
   }
 
   .header__inner {
-    height: 64px;
+    height: var(--header-height);
   }
 
   /* Hero */
   .hero {
     min-height: auto;
-    padding-top: calc(64px + var(--space-xl));
+    padding-top: calc(var(--header-height) + var(--space-xl));
     padding-bottom: var(--space-xl);
   }
 
   .hero--home {
     min-height: auto;
-    padding-top: calc(64px + var(--space-xl));
+    padding-top: calc(var(--header-height) + var(--space-xl));
   }
 
   .page-hero {
-    padding-top: calc(64px + var(--space-2xl));
+    padding-top: calc(var(--header-height) + var(--space-2xl));
     padding-bottom: var(--space-xl);
   }
 
   .page-hero__image {
     margin-top: var(--space-lg);
+  }
+
+  /* Marquee */
+  .marquee__item {
+    font-size: 0.8rem;
+    gap: 1.2rem;
+    padding: 0 1.2rem;
   }
 
   /* Services */
@@ -111,9 +171,27 @@
     grid-template-columns: 1fr;
   }
 
+  .journal-grid--magazine .journal-card:first-child {
+    grid-column: 1;
+    display: block;
+  }
+
+  /* Photo Grid */
+  .photo-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .photo-grid__item:nth-child(n+5) {
+    display: none;
+  }
+
   /* Forms */
   .form__row {
     grid-template-columns: 1fr;
+  }
+
+  .form {
+    padding: var(--space-lg);
   }
 
   .lead-magnet__form {
@@ -122,6 +200,21 @@
 
   .lead-magnet__form .btn {
     justify-content: center;
+  }
+
+  /* Process Steps */
+  .process-steps::before {
+    display: none;
+  }
+
+  /* Pull Quote */
+  .pull-quote__text {
+    font-size: clamp(1.2rem, 3vw, 1.5rem);
+  }
+
+  /* Full Bleed */
+  .full-bleed {
+    height: 280px;
   }
 
   /* Footer */
@@ -134,6 +227,37 @@
   .footer__nav {
     flex-wrap: wrap;
   }
+
+  /* Testimonial */
+  .testimonial-quote__text {
+    font-size: clamp(1.1rem, 3vw, 1.4rem);
+  }
+
+  .testimonial-quote__mark {
+    font-size: 4rem;
+  }
+
+  /* Hero Media Stack */
+  .hero__media-stack {
+    padding: 1rem;
+  }
+
+  .hero__image-main {
+    width: 80%;
+  }
+
+  .hero__image-accent {
+    width: 50%;
+  }
+
+  .hero__image-frame {
+    display: none;
+  }
+
+  /* Calendar */
+  .calendar-placeholder {
+    padding: var(--space-lg);
+  }
 }
 
 /* --- Mobile (max-width: 480px) --- */
@@ -143,6 +267,7 @@
     --space-2xl: 2.5rem;
     --space-xl: 2rem;
     --space-lg: 1.5rem;
+    --header-height: 60px;
   }
 
   html {
@@ -155,7 +280,7 @@
 
   .header__inner {
     padding: 0 var(--space-md);
-    height: 60px;
+    height: var(--header-height);
   }
 
   .header__logo {
@@ -164,6 +289,20 @@
 
   .hero__image-placeholder {
     aspect-ratio: 4 / 5;
+  }
+
+  .hero__media-stack {
+    padding: 0.5rem;
+  }
+
+  .hero__image-main {
+    width: 90%;
+  }
+
+  .hero__image-accent {
+    width: 55%;
+    right: -0.5rem;
+    bottom: -0.5rem;
   }
 
   .service-card__number {
@@ -191,6 +330,84 @@
   .journal-card__title {
     font-size: 1.2rem;
   }
+
+  .photo-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3px;
+  }
+
+  .marquee {
+    padding: 10px 0;
+  }
+
+  .marquee__item {
+    font-size: 0.75rem;
+    gap: 1rem;
+    padding: 0 1rem;
+  }
+
+  /* Timeline mobile */
+  .timeline__item {
+    grid-template-columns: 1fr;
+    gap: var(--space-xs);
+    padding-left: var(--space-lg);
+  }
+
+  .timeline::before {
+    left: 0;
+  }
+
+  .timeline__dot {
+    position: absolute;
+    left: 0;
+    top: 4px;
+  }
+
+  .timeline__item {
+    position: relative;
+  }
+
+  /* Accordion mobile */
+  .accordion__header {
+    font-size: 1rem;
+    padding: var(--space-sm) 0;
+  }
+
+  /* Full Bleed mobile */
+  .full-bleed {
+    height: 220px;
+  }
+
+  /* Testimonial mobile */
+  .testimonial-quote__mark {
+    font-size: 3rem;
+    margin-bottom: -1rem;
+  }
+}
+
+/* --- Small Mobile (max-width: 360px) --- */
+@media (max-width: 360px) {
+  :root {
+    --space-lg: 1.25rem;
+    --space-md: 1.25rem;
+  }
+
+  html {
+    font-size: 14px;
+  }
+
+  .header__logo span {
+    display: none;
+  }
+
+  .hero__buttons {
+    flex-direction: column;
+  }
+
+  .hero__buttons .btn {
+    text-align: center;
+    justify-content: center;
+  }
 }
 
 /* --- Large screens (min-width: 1400px) --- */
@@ -202,6 +419,17 @@
   .hero--home {
     min-height: 95vh;
   }
+
+  .photo-grid {
+    grid-template-columns: repeat(8, 1fr);
+  }
+}
+
+/* --- Extra large screens (min-width: 1800px) --- */
+@media (min-width: 1800px) {
+  html {
+    font-size: 18px;
+  }
 }
 
 /* --- Print Styles --- */
@@ -211,7 +439,9 @@
   .nav-overlay,
   .footer,
   .cta-section,
-  .lead-magnet {
+  .lead-magnet,
+  .marquee,
+  .photo-grid {
     display: none !important;
   }
 
@@ -230,6 +460,11 @@
     color: black;
     text-decoration: underline;
   }
+
+  .animate-on-scroll {
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
 
 /* --- Reduced Motion --- */
@@ -246,8 +481,48 @@
     scroll-behavior: auto;
   }
 
-  .animate-on-scroll {
+  .animate-on-scroll,
+  .animate-on-scroll--left,
+  .animate-on-scroll--right,
+  .animate-on-scroll--scale {
     opacity: 1;
     transform: none;
+  }
+
+  .hero__label,
+  .hero__title,
+  .hero__subtitle,
+  .hero__text,
+  .hero__divider,
+  .hero__buttons,
+  .hero__media {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+
+  .marquee__inner {
+    animation: none;
+  }
+
+  .nav-overlay__link {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* --- High contrast mode --- */
+@media (prefers-contrast: high) {
+  :root {
+    --color-border: #999;
+    --color-muted: #666;
+    --color-accent: #6B5335;
+  }
+
+  .glass-card,
+  .service-card,
+  .service-item {
+    backdrop-filter: none;
+    background: var(--color-white);
   }
 }

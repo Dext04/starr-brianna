@@ -68,37 +68,59 @@
       <div class="hero__grid">
         <div class="hero__content">
           <p class="hero__label">Welcome</p>
-          <h1 class="hero__title">Beauty, order,<br>and intention&mdash;<br>in everything.</h1>
+          <h1 class="hero__title">Beauty, order,<br>and intention&mdash;<br><span class="text-gradient">in everything.</span></h1>
           <div class="hero__divider"></div>
           <p class="hero__subtitle">Creator. Organizer. Storyteller. Strategist.</p>
           <p class="hero__text">I help people and brands create spaces, stories, and systems that feel as good as they look. Whether it's your home, your business, or your next big idea&mdash;I bring clarity, beauty, and heart to the work.</p>
-          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <div class="hero__buttons">
             <a href="services.html" class="btn btn--primary">Work With Me</a>
-            <a href="about.html" class="btn btn--ghost">My Story</a>
+            <a href="about.html" class="btn btn--outline">My Story</a>
           </div>
         </div>
         <div class="hero__media">
-          <div class="hero__image-placeholder">
-            <span class="placeholder-label">[HERO_PHOTO]</span>
-          </div>
-          <div class="hero__video-placeholder">
-            <!-- Replace placeholder with video embed or HTML5 video -->
-            <!-- Example: <video src="your-video.mp4" poster="poster.jpg" controls></video> -->
-            <!-- Example: <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
-            <span class="placeholder-label">[HERO_VIDEO]</span>
+          <div class="hero__media-stack">
+            <div class="hero__image-main">
+              <span class="placeholder-label">[HERO_PHOTO]</span>
+            </div>
+            <div class="hero__image-accent">
+              <span class="placeholder-label">[ACCENT_PHOTO]</span>
+            </div>
+            <div class="hero__image-frame"></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ========== MARQUEE TICKER ========== -->
+  <div class="marquee">
+    <div class="marquee__inner">
+      <span class="marquee__item">Creator</span>
+      <span class="marquee__item">Organizer</span>
+      <span class="marquee__item">Storyteller</span>
+      <span class="marquee__item">Strategist</span>
+      <span class="marquee__item">Creative Director</span>
+      <span class="marquee__item">Community Builder</span>
+      <span class="marquee__item">Brand Consultant</span>
+      <span class="marquee__item">Writer</span>
+      <span class="marquee__item">Creator</span>
+      <span class="marquee__item">Organizer</span>
+      <span class="marquee__item">Storyteller</span>
+      <span class="marquee__item">Strategist</span>
+      <span class="marquee__item">Creative Director</span>
+      <span class="marquee__item">Community Builder</span>
+      <span class="marquee__item">Brand Consultant</span>
+      <span class="marquee__item">Writer</span>
+    </div>
+  </div>
+
   <!-- ========== SERVICES OVERVIEW ========== -->
   <section class="section section--alt">
     <div class="container">
       <div class="section__header">
-        <p class="text-muted">What I Do</p>
-        <h2>Three ways I serve</h2>
-        <p>Every project is rooted in intention, beauty, and a deep belief that how we live and work matters.</p>
+        <p class="text-muted animate-on-scroll">What I Do</p>
+        <h2 class="animate-on-scroll">Three ways I serve</h2>
+        <p class="animate-on-scroll">Every project is rooted in intention, beauty, and a deep belief that how we live and work matters.</p>
       </div>
       <div class="services-grid stagger-children">
 
@@ -130,15 +152,62 @@
     </div>
   </section>
 
+  <!-- ========== TESTIMONIAL / QUOTE ========== -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="testimonial-quote animate-on-scroll--scale">
+        <span class="testimonial-quote__mark">&ldquo;</span>
+        <p class="testimonial-quote__text">Working with Starr-Brianna was transformative. She didn't just organize my space&mdash;she helped me see my own life with fresh eyes. Everything she touches becomes more beautiful and more intentional.</p>
+        <p class="testimonial-quote__author">
+          [CLIENT_NAME]
+          <span>[CLIENT_TITLE / LOCATION]</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
   <!-- ========== ABOUT TEASER ========== -->
-  <section class="section">
+  <section class="section section--alt">
     <div class="container container--narrow" style="text-align: center;">
       <p class="text-muted animate-on-scroll">The Heart Behind the Work</p>
-      <h2 class="animate-on-scroll" style="margin-bottom: 1.5rem;">There&rsquo;s a thread that connects everything I do.</h2>
-      <p class="animate-on-scroll" style="font-family: var(--font-accent); font-size: 1.15rem; font-style: italic; color: var(--color-accent); max-width: 580px; margin: 0 auto 2rem;">
+      <h2 class="animate-on-scroll" style="margin-bottom: 1.5rem;">There&rsquo;s a thread that connects<br>everything I do.</h2>
+      <p class="animate-on-scroll" style="font-family: var(--font-accent); font-size: 1.2rem; font-style: italic; color: var(--color-accent); max-width: 600px; margin: 0 auto 2rem; line-height: 1.7;">
         It&rsquo;s the belief that beauty is not a luxury&mdash;it&rsquo;s a language. And when we create with intention, we create space for people to feel seen, cared for, and inspired.
       </p>
       <a href="about.html" class="btn btn--outline animate-on-scroll">Read My Story</a>
+    </div>
+  </section>
+
+  <!-- ========== PHOTO GRID ========== -->
+  <section>
+    <div class="photo-grid">
+      <div class="photo-grid__item">
+        <div class="photo-grid__placeholder">[PHOTO_1]</div>
+      </div>
+      <div class="photo-grid__item">
+        <div class="photo-grid__placeholder">[PHOTO_2]</div>
+      </div>
+      <div class="photo-grid__item">
+        <div class="photo-grid__placeholder">[PHOTO_3]</div>
+      </div>
+      <div class="photo-grid__item">
+        <div class="photo-grid__placeholder">[PHOTO_4]</div>
+      </div>
+      <div class="photo-grid__item">
+        <div class="photo-grid__placeholder">[PHOTO_5]</div>
+      </div>
+      <div class="photo-grid__item">
+        <div class="photo-grid__placeholder">[PHOTO_6]</div>
+      </div>
+      <div class="photo-grid__item">
+        <div class="photo-grid__placeholder">[PHOTO_7]</div>
+      </div>
+      <div class="photo-grid__item">
+        <div class="photo-grid__placeholder">[PHOTO_8]</div>
+      </div>
+    </div>
+    <div class="photo-grid__label">
+      <a href="[INSTAGRAM_URL]" target="_blank" rel="noopener">Follow along on Instagram &rarr;</a>
     </div>
   </section>
 
